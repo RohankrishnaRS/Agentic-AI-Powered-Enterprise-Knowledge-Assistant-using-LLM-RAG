@@ -1,21 +1,37 @@
-# Agentic AI – Enterprise Knowledge Assistant (Offline)
+Agentic AI Powered Enterprise Knowledge Assistant
+(LLM + RAG Architecture)
+📌 Overview
+This project implements an Agentic AI-powered enterprise knowledge assistant using Retrieval-Augmented Generation (RAG).
+It enables users to query internal enterprise documents and receive context‑aware, accurate answers, even in offline or restricted environments.
+The system demonstrates agentic behavior by orchestrating document retrieval, reasoning, and response generation using modular components.
 
-## 📌 Overview
-This project is an **offline Agentic AI system** designed for enterprise environments.  
-It performs **knowledge retrieval, reasoning, and response aggregation** using FAISS and HuggingFace embeddings — without internet or paid LLM APIs.
+🧠 Key Concepts Used
 
-## 🧠 Key Features
-- ✅ Agentic reasoning pipeline
-- ✅ Retrieval-Augmented Generation (RAG)
-- ✅ Offline FAISS vector database
-- ✅ No OpenAI / Internet dependency
-- ✅ Enterprise-safe architecture
+Agentic AI
+Retrieval Augmented Generation (RAG)
+Vector Databases (FAISS)
+Embeddings (HuggingFace / Sentence Transformers)
+LLM-ready architecture
+Environment-based configuration
 
-## 🏗️ Architecture
-1. Documents ingested via `ingest.py`
-2. Embedded using HuggingFace sentence-transformers
-3. Stored in FAISS vector store
-4. Agent logic searches + aggregates knowledge
-5. Response returned to user
 
-## 📁 Folder Structure
+✨ Features
+✅ Enterprise document ingestion
+✅ Semantic search using vector embeddings
+✅ Agent-style reasoning pipeline
+✅ Modular & extensible architecture
+✅ Works offline (no mandatory API calls)
+✅ Secure handling of environment variables
+
+🏗️ Architecture Flow
+User Query
+   ↓
+Agent Logic
+   ↓
+Vector Search (FAISS)
+   ↓
+Relevant Chunks
+   ↓
+Answer Aggregation
+   ↓
+Final Response
